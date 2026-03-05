@@ -1,0 +1,80 @@
+/* Background */
+.admin-navbar {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 12px 20px;
+}
+
+/* Brand */
+.brand-text {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+/* Links */
+.nav-hover {
+  color: #eaeaea !important;
+  font-size: 17px;
+  margin-right: 15px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-hover::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background: #00ffd5;
+  transition: width 0.3s;
+}
+
+.nav-hover:hover::after {
+  width: 100%;
+}
+
+.nav-hover:hover {
+  color: #00ffd5 !important;
+}
+
+/* Right section */
+.admin-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: white;
+}
+
+/* Admin Badge */
+.admin-badge {
+  background: #00ffd5;
+  color: #0f2027;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Name */
+.admin-name {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Logout */
+.logout-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #ff4d4d;
+  border-color: #ff4d4d;
+}
